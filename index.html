@@ -1,266 +1,411 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Allan – Software Developer</title>
+<title>Allan Leal — Desenvolvedor de Software</title>
+<meta name="description" content="Currículo de Allan Leal da Luz — desenvolvedor de software júnior com foco em backend e dados. Dois anos de desenvolvimento no Metrô de São Paulo, FATEC e SENAI.">
+<meta property="og:title" content="Allan Leal — Desenvolvedor de Software">
+<meta property="og:description" content="Backend, dados e projetos publicados no GitHub. Formação técnica pelo SENAI e FATEC Zona Sul.">
+<meta property="og:type" content="profile">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
-<style>
-:root{
-  --bg:#0d1320; --surface:#151d2f; --line:#26324b;
-  --text:#e8edf7; --muted:#9aa8c4; --accent:#6ea8ff; --accent-ink:#0d1320;
-  --display:'Space Grotesk',system-ui,sans-serif;
-  --body:'IBM Plex Sans',system-ui,sans-serif;
-  --mono:'IBM Plex Mono',ui-monospace,monospace;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 var(--body)}
-a{color:inherit}
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-.wrap{max-width:960px;margin:0 auto;padding:0 24px}
-
-/* Hero */
-.hero{padding:96px 0 72px;display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center}
-.hero h1{font:700 clamp(3rem,8vw,5.5rem)/1 var(--display);margin:0 0 12px;letter-spacing:-.03em}
-.hero .role{font:500 1.35rem var(--display);color:var(--accent);margin:0 0 20px}
-.hero p{color:var(--muted);max-width:46ch;margin:0 0 28px}
-.btns{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-block;padding:11px 22px;border-radius:999px;font:500 .95rem var(--body);text-decoration:none;border:1px solid var(--line);transition:background .2s,color .2s}
-.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
-.btn:hover{background:var(--surface)}
-.btn.primary:hover{background:#9cc2ff}
-
-.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-.term-bar{display:flex;gap:7px;padding:12px 16px;border-bottom:1px solid var(--line)}
-.term-bar i{width:11px;height:11px;border-radius:50%;background:var(--line)}
-.term pre{margin:0;padding:20px;font:400 .88rem/1.7 var(--mono);overflow-x:auto;color:var(--text)}
-.k{color:var(--accent)} .s{color:#a8d8b9} .c{color:var(--muted)}
-
-/* Sections */
-section{padding:56px 0;border-top:1px solid var(--line)}
-h2{font:700 1.9rem var(--display);margin:0 0 28px;letter-spacing:-.01em}
-.about{max-width:64ch}
-.about p{margin:0 0 16px;color:var(--muted)}
-.about strong{color:var(--text);font-weight:500}
-
-.edu{display:grid;gap:16px}
-.edu-item{display:grid;grid-template-columns:150px 1fr;gap:16px}
-.edu-item .when{color:var(--accent);font:500 .95rem var(--display)}
-.edu-item h3{margin:0;font:500 1.1rem var(--display)}
-.edu-item p{margin:2px 0 0;color:var(--muted);font-size:.95rem}
-
-.skills{display:grid;gap:22px}
-.skill-row{display:grid;grid-template-columns:150px 1fr;gap:16px;align-items:start}
-.skill-row h3{margin:6px 0 0;font:500 1rem var(--display);color:var(--muted)}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-size:.92rem}
-.chip.main{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);font-weight:500}
-
-.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
-.proj{display:block;text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px;transition:border-color .2s,transform .2s}
-.proj:hover{border-color:var(--accent);transform:translateY(-3px)}
-.proj.wide{grid-column:1/-1}
-.proj .tag{display:inline-block;margin:0 0 10px;color:var(--accent);font:500 .85rem var(--display)}
-.proj h3{margin:0 0 8px;font:700 1.25rem var(--display)}
-.proj .go{display:inline-block;margin-top:14px;color:var(--accent);font:500 .9rem var(--body)}
-.proj p{margin:0 0 16px;color:var(--muted);font-size:.95rem}
-.proj .chips .chip{font-size:.8rem;padding:3px 11px;background:transparent}
-
-/* Quotes */
-.quotes{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:44px 40px}
-blockquote{margin:0;min-height:150px}
-blockquote p{font:500 clamp(1.5rem,3.6vw,2.3rem)/1.3 var(--display);margin:0 0 18px;letter-spacing:-.01em}
-blockquote footer{color:var(--accent);font:500 1rem var(--display)}
-.q-nav{display:flex;align-items:center;gap:14px;margin-top:24px}
-.q-nav button{background:transparent;color:var(--text);border:1px solid var(--line);border-radius:999px;padding:8px 18px;font:500 .9rem var(--body);cursor:pointer;transition:background .2s}
-.q-nav button:hover{background:var(--bg)}
-.q-count{margin-left:auto;color:var(--muted);font:400 .85rem var(--mono)}
-
-footer.page{padding:40px 0 64px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
-
-@media(max-width:720px){
-  .hero{grid-template-columns:1fr;padding:64px 0 48px}
-  .edu-item,.skill-row{grid-template-columns:1fr;gap:4px}
-  .quotes{padding:30px 22px}
-}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/print.css" media="print">
 </head>
 <body>
-<main class="wrap">
+<a class="skip" href="#main" data-en="Skip to content">Pular para o conteúdo</a>
 
-  <header class="hero">
-    <div>
-      <h1>Allan</h1>
-      <p class="role">Software Developer · Backend</p>
-      <p>I build efficient, scalable web solutions and juggle several projects at once. Right now I'm focused on Python and JavaScript.</p>
-      <div class="btns">
-        <a class="btn primary" href="https://github.com/allanlealluz">See my GitHub</a>
-        <a class="btn" href="https://www.linkedin.com/in/allan-leal-programmer/">LinkedIn</a>
-        <a class="btn" href="#projects">View projects</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Allan Leal — início">
+      <span class="mark">AL</span>
+      <span class="who">
+        <b>Allan Leal</b>
+        <small data-en="Software Developer">Desenvolvedor de Software</small>
+      </span>
+    </a>
+    <nav class="links" aria-label="Seções do currículo" data-en-aria="Resume sections">
+      <a href="#destaques" data-en="Highlights">Destaques</a>
+      <a href="#experiencia" data-en="Experience">Experiência</a>
+      <a href="#formacao" data-en="Education">Formação</a>
+      <a href="#competencias" data-en="Skills">Competências</a>
+      <a href="#projetos" data-en="Projects">Projetos</a>
+      <a href="#contato" data-en="Contact">Contato</a>
+    </nav>
+    <div class="actions">
+      <button class="lang" id="lang" type="button" aria-label="Switch to English"><span id="lang-label">EN</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+
+    <!-- ── Hero ─────────────────────────────────────── -->
+    <section class="hero" id="top">
+      <div>
+        <p class="eyebrow" data-en="São Paulo, SP · Brazil">São Paulo, SP · Brasil</p>
+        <h1>Allan <span>Leal</span> da Luz</h1>
+        <p class="role" data-en="<b>Junior</b> Software Developer · Backend &amp; Data">Desenvolvedor de Software <b>Júnior</b> · Backend e Dados</p>
+        <p class="lede" data-en="Early-career developer focused on backend and data. Two years building software at São Paulo Metro, a technical degree from SENAI and a BSc in progress at FATEC — creating APIs, integrations and web products that are already on GitHub.">
+          Desenvolvedor em início de carreira com foco em backend e dados. Dois anos construindo software no Metrô de São Paulo, formação técnica pelo SENAI e graduação em andamento na FATEC — criando APIs, integrações e produtos web que já estão no GitHub.
+        </p>
+        <div class="btns">
+          <a class="btn primary" href="mailto:allanlealluz@gmail.com" data-en="Get in touch">Fale comigo</a>
+          <a class="btn" id="cv-download" href="#" data-en="Download CV (PDF)">Baixar CV (PDF)</a>
+          <a class="btn" href="https://github.com/allanlealluz" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="btn" href="https://www.linkedin.com/in/allan-leal-programmer/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        </div>
+        <ul class="contact-inline">
+          <li><a href="mailto:allanlealluz@gmail.com">allanlealluz@gmail.com</a></li>
+          <li><a href="tel:+5511941313923">+55 11 94131-3923</a></li>
+          <li><a href="https://www.linkedin.com/in/allan-leal-programmer/" target="_blank" rel="noopener">linkedin.com/in/allan-leal-programmer</a></li>
+          <li><a href="https://github.com/allanlealluz" target="_blank" rel="noopener">github.com/allanlealluz</a></li>
+        </ul>
+      </div>
+
+      <aside class="codecard" aria-hidden="true">
+        <div class="codebar"><i></i><i></i><i></i><span class="file">profile.json</span></div>
+<pre class="code">{
+  <span class="tok-k">"name"</span>: <span class="tok-s">"Allan Leal da Luz"</span>,
+  <span class="tok-k">"role"</span>: <span class="tok-s">"Software Developer"</span>,
+  <span class="tok-k">"focus"</span>: [<span class="tok-s">"backend"</span>, <span class="tok-s">"data"</span>],
+  <span class="tok-k">"studying"</span>: <span class="tok-s">"FATEC · Multiplatform Dev"</span>,
+  <span class="tok-k">"stack"</span>: [
+    <span class="tok-s">"Java"</span>, <span class="tok-s">"Spring Boot"</span>,
+    <span class="tok-s">"Node.js"</span>, <span class="tok-s">"Python"</span>
+  ],
+  <span class="tok-k">"location"</span>: <span class="tok-s">"São Paulo, BR"</span>,
+  <span class="tok-k">"english"</span>: <span class="tok-s">"intermediate"</span>,
+  <span class="tok-k">"open_to"</span>: <span class="tok-s">"junior · internship"</span>
+}</pre>
+        <div class="status"><i></i><span data-en="Open to internships and junior roles">Aberto a estágio e posições júnior</span></div>
+      </aside>
+    </section>
+
+    <!-- ── Stats ────────────────────────────────────── -->
+    <div class="stats">
+      <div class="stat">
+        <b>2 <em data-en="yrs">anos</em></b>
+        <span data-en="Building software at São Paulo Metro (2024–2026)">Desenvolvendo software no Metrô de São Paulo (2024–2026)</span>
+      </div>
+      <div class="stat">
+        <b>6 <em data-en="projects">projetos</em></b>
+        <span data-en="Public on GitHub, from elderly health to cybersecurity">Públicos no GitHub, de saúde do idoso a cibersegurança</span>
+      </div>
+      <div class="stat">
+        <b>11 <em data-en="certs">certificações</em></b>
+        <span data-en="FIAP, IBM, Anthropic, Cisco, Microsoft and SENAI">FIAP, IBM, Anthropic, Cisco, Microsoft e SENAI</span>
+      </div>
+      <div class="stat">
+        <b><em data-en="2nd">2º</em> <span class="unit" data-en="place">lugar</span></b>
+        <span data-en="Samsung Innovation Campus 2024, among 10 teams">Samsung Innovation Campus 2024, entre 10 equipes</span>
       </div>
     </div>
-    <div class="term" aria-hidden="true">
-      <div class="term-bar"><i></i><i></i><i></i></div>
-<pre><span class="k">class</span> Allan:
-    studying = <span class="s">"Fatec – Multiplatform Software Dev"</span>
-    focus    = [<span class="s">"Python"</span>, <span class="s">"JavaScript"</span>]
-    learning = [<span class="s">"React"</span>, <span class="s">"React Native"</span>]
-    projects = <span class="s">"many, in parallel"</span>
 
-    <span class="k">def</span> build(self):
-        <span class="k">return</span> <span class="s">"clean, scalable code"</span></pre>
-    </div>
-  </header>
+    <!-- ── Highlights ───────────────────────────────── -->
+    <section id="destaques">
+      <div class="sec-head">
+        <span class="sec-num">01 / <span data-en="Highlights">Destaques</span></span>
+        <div>
+          <h2 data-en="Projects that show how I think">Projetos que mostram como eu penso</h2>
+          <p data-en="Three case studies with the challenge, the approach and the result — not just a list of technologies.">Três estudos de caso com o problema, a abordagem e o resultado — não apenas uma lista de tecnologias.</p>
+        </div>
+      </div>
 
-  <section id="about">
-    <h2>About me</h2>
-    <div class="about">
-      <p>I'm a software developer studying <strong>Multiplatform Software Development at Fatec</strong>, with a strong backend background. I work on several projects at the same time, which keeps me practicing and shipping.</p>
-      <p>My current focus is <strong>Python and JavaScript</strong>, but I'm comfortable in other languages too, including PHP. I work with HTML, CSS, Bootstrap and Firebase, manage data with MySQL and Redis, and I'm now exploring React JS and React Native to build web and mobile apps.</p>
-    </div>
-  </section>
+      <div class="cases">
+        <article class="case">
+          <div class="case-top">
+            <div>
+              <p class="kicker" data-en="Team project · Digital health">Projeto em equipe · Saúde digital</p>
+              <h3>Monsai</h3>
+              <p class="case-sub" data-en="A gamified elderly health-monitoring app, available on Web and Android.">Aplicação gamificada de monitoramento da saúde de idosos, nas versões Web e Android.</p>
+            </div>
+            <a class="case-link" href="https://github.com/allanlealluz/aaci-monsai-backend" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+          <div class="case-grid">
+            <div>
+              <h4 data-en="Challenge">Desafio</h4>
+              <p data-en="Keeping elderly health monitoring continuous and engaging requires a simple experience for the user and a reliable backend behind it.">Manter o acompanhamento da saúde de idosos contínuo e envolvente exige uma experiência simples para o usuário e um backend confiável por trás.</p>
+            </div>
+            <div>
+              <h4 data-en="Approach">Abordagem</h4>
+              <p data-en="I architected and implemented the RESTful API with Node.js, Express.js and PostgreSQL, including customizable group challenges, social login and push notifications.">Arquitetei e implementei a API RESTful em Node.js, Express.js e PostgreSQL, com desafios em grupo personalizáveis, login social e notificações push.</p>
+            </div>
+            <div>
+              <h4 data-en="Result">Resultado</h4>
+              <p class="out" data-en="A scalable backend integrated with the Web and Android versions, validated through usability tests with real users.">Backend escalável integrado às versões Web e Android, validado com testes de usabilidade com usuários reais.</p>
+            </div>
+          </div>
+          <div class="chips">
+            <span class="chip">Node.js</span><span class="chip">Express.js</span><span class="chip">PostgreSQL</span><span class="chip">REST API</span><span class="chip">Facebook Login</span><span class="chip">Push · GCM</span><span class="chip">Android</span>
+          </div>
+        </article>
 
-  <section id="education">
-    <h2>Education</h2>
-    <div class="edu">
-      <div class="edu-item">
-        <div class="when">In progress</div>
-        <div><h3>Multiplatform Software Development</h3><p>Fatec</p></div>
-      </div>
-      <div class="edu-item">
-        <div class="when">Program</div>
-        <div><h3>Innovation Campus</h3><p>Samsung</p></div>
-      </div>
-      <div class="edu-item">
-        <div class="when">Courses</div>
-        <div><h3>Programming Logic</h3><p>Senai</p></div>
-      </div>
-      <div class="edu-item">
-        <div class="when">Courses</div>
-        <div><h3>Information Technology</h3><p>Senai</p></div>
-      </div>
-      <div class="edu-item">
-        <div class="when">Certificates</div>
-        <div><h3>HTML, CSS, and JavaScript</h3><p>Coursera</p></div>
-      </div>
-      <div class="edu-item">
-        <div class="when">Certificates</div>
-        <div><h3>JavaScript – jQuery and JSON</h3><p>Coursera</p></div>
-      </div>
-    </div>
-  </section>
+        <article class="case">
+          <div class="case-top">
+            <div>
+              <p class="kicker" data-en="Personal project · Cybersecurity">Projeto pessoal · Cibersegurança</p>
+              <h3>SafeClick</h3>
+              <p class="case-sub" data-en="An intelligent digital security system that analyzes links, files and data breaches in real time.">Sistema inteligente de segurança digital para analisar links, arquivos e vazamentos de dados em tempo real.</p>
+            </div>
+            <a class="case-link" href="https://github.com/allanlealluz/SafeClick" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+          <div class="case-grid">
+            <div>
+              <h4 data-en="Challenge">Desafio</h4>
+              <p data-en="Users have no easy way to know whether a link, file or email is a scam — or whether their data has already leaked.">Usuários não têm como saber, sozinhos, se um link, arquivo ou e-mail é golpe — ou se seus dados já vazaram.</p>
+            </div>
+            <div>
+              <h4 data-en="Approach">Abordagem</h4>
+              <p data-en="I integrated the Google Security, VirusTotal and HaveIBeenPwned APIs with engines that inspect suspicious links, binary files and image metadata, plus an educational track on social engineering.">Integrei as APIs do Google Security, VirusTotal e HaveIBeenPwned com motores de verificação de links suspeitos, arquivos binários e metadados de imagens, além de uma trilha educacional sobre engenharia social.</p>
+            </div>
+            <div>
+              <h4 data-en="Result">Resultado</h4>
+              <p class="out" data-en="Real-time risk analysis and cybersecurity best practices in a single platform, from breach detection to user awareness.">Análise de risco em tempo real e boas práticas de cibersegurança em uma única plataforma, da detecção de vazamentos à conscientização do usuário.</p>
+            </div>
+          </div>
+          <div class="chips">
+            <span class="chip">JavaScript</span><span class="chip">Google Security</span><span class="chip">VirusTotal</span><span class="chip">HaveIBeenPwned</span><span class="chip">REST APIs</span>
+          </div>
+        </article>
 
-  <section id="skills">
-    <h2>Skills</h2>
-    <div class="skills">
-      <div class="skill-row">
-        <h3>Current focus</h3>
-        <div class="chips"><span class="chip main">Python</span><span class="chip main">JavaScript</span></div>
+        <article class="case">
+          <div class="case-top">
+            <div>
+              <p class="kicker" data-en="Samsung Innovation Campus · Education">Samsung Innovation Campus · Educação</p>
+              <h3>C2W — Class to World</h3>
+              <p class="case-sub" data-en="An online education platform using AI to personalize the learning experience.">Plataforma de educação online com inteligência artificial para personalizar a experiência de aprendizagem.</p>
+            </div>
+            <a class="case-link" href="https://github.com/allanlealluz/C2W-SAMSUNG_Project" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+          <div class="case-grid">
+            <div>
+              <h4 data-en="Challenge">Desafio</h4>
+              <p data-en="One-size-fits-all study paths do not follow each student's pace or difficulties.">Trilhas de estudo iguais para todos não acompanham o ritmo nem as dificuldades de cada aluno.</p>
+            </div>
+            <div>
+              <h4 data-en="Approach">Abordagem</h4>
+              <p data-en="I built the application in Python and Flask, integrating AI for personalization and performance prediction as part of the Samsung Innovation Campus program.">Construí a aplicação em Python e Flask, integrando IA para personalização e predição de desempenho dentro do programa Samsung Innovation Campus.</p>
+            </div>
+            <div>
+              <h4 data-en="Result">Resultado</h4>
+              <p class="out" data-en="2nd place among 10 teams in the program, with a platform that adapts content to each student's performance.">2º lugar entre 10 equipes no programa, com uma plataforma que adapta o conteúdo ao desempenho de cada aluno.</p>
+            </div>
+          </div>
+          <div class="chips">
+            <span class="chip">Python</span><span class="chip">Flask</span><span class="chip" data-en="AI">IA</span><span class="chip" data-en="Education">Educação</span><span class="chip">Samsung</span>
+          </div>
+        </article>
       </div>
-      <div class="skill-row">
-        <h3>Also familiar with</h3>
-        <div class="chips"><span class="chip">Java</span><span class="chip">Spring Boot</span><span class="chip">PHP</span><span class="chip">Other languages</span></div>
-      </div>
-      <div class="skill-row">
-        <h3>Web</h3>
-        <div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">Bootstrap</span><span class="chip">Firebase</span></div>
-      </div>
-      <div class="skill-row">
-        <h3>APIs & IoT</h3>
-        <div class="chips"><span class="chip">REST</span><span class="chip">JWT</span><span class="chip">MQTT</span><span class="chip">Swagger</span></div>
-      </div>
-      <div class="skill-row">
-        <h3>Databases</h3>
-        <div class="chips"><span class="chip">MySQL</span><span class="chip">PostgreSQL</span><span class="chip">Redis</span></div>
-      </div>
-      <div class="skill-row">
-        <h3>Learning</h3>
-        <div class="chips"><span class="chip">React JS</span><span class="chip">React Native</span></div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="projects">
-    <h2>Projects</h2>
-    <div class="projects">
-      <a class="proj wide" href="https://github.com/allanlealluz/aaci-monsai-backend">
-        <span class="tag">Team project · IoT</span>
-        <h3>Monsai</h3>
-        <p>Backend API for smart IoT monitoring. Devices send telemetry over MQTT, the API processes it in real time, stores it in PostgreSQL and shows it in the system. It has stateless JWT authentication, Swagger docs and a modular layered architecture, and it connects to a web frontend, a mobile app and the IoT devices. Built with a four-person team.</p>
-        <div class="chips"><span class="chip">Java 21</span><span class="chip">Spring Boot</span><span class="chip">PostgreSQL</span><span class="chip">MQTT</span><span class="chip">JWT</span><span class="chip">Swagger</span></div>
-      </a>
-      <a class="proj" href="https://github.com/allanlealluz/Beman">
-        <span class="tag">Web app</span>
-        <h3>Beman</h3>
-        <p>Pulls quotes from several APIs: quote of the day, philosophy (Nietzsche and the Stoics) and the Bible. You can also search by theme.</p>
-        <div class="chips"><span class="chip">JavaScript</span><span class="chip">REST APIs</span><span class="chip">HTML/CSS</span></div>
-      </a>
-      <a class="proj" href="https://github.com/allanlealluz/C2W-SAMSUNG_Project">
-        <span class="tag">Samsung Innovation Campus</span>
-        <h3>C2W – Class to World</h3>
-        <p>An online learning platform that uses artificial intelligence to personalize the education experience, built on Flask.</p>
-        <div class="chips"><span class="chip">Python</span><span class="chip">Flask</span><span class="chip">AI</span></div>
-      </a>
-      <a class="proj" href="https://github.com/allanlealluz/LeveLog-Projeto-Senai">
-        <span class="tag">Senai project</span>
-        <h3>LeveLog</h3>
-        <p>A web platform to explore games, with trailers, screenshots, reviews and technical details for each title.</p>
-        <div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></div>
-      </a>
-      <a class="proj" href="https://github.com/allanlealluz/Sistema-bancario-Springboot">
-        <span class="tag">Backend</span>
-        <h3>Banking system</h3>
-        <p>A banking system built with Java and Spring Boot.</p>
-        <div class="chips"><span class="chip">Java</span><span class="chip">Spring Boot</span></div>
-      </a>
-    </div>
-  </section>
-
-  <section id="quotes">
-    <h2>Words I code by</h2>
-    <div class="quotes">
-      <blockquote aria-live="polite">
-        <p id="q-text"></p>
-        <footer id="q-author"></footer>
-      </blockquote>
-      <div class="q-nav">
-        <button id="prev" type="button">Previous</button>
-        <button id="next" type="button">Next quote</button>
-        <span class="q-count" id="q-count"></span>
+    <!-- ── Experience ───────────────────────────────── -->
+    <section id="experiencia">
+      <div class="sec-head">
+        <span class="sec-num">02 / <span data-en="Experience">Experiência</span></span>
+        <div>
+          <h2 data-en="Professional experience">Experiência profissional</h2>
+          <p data-en="From the corporate environment to the classroom: two years building software at one of Latin America's largest transit companies.">Do ambiente corporativo à sala de aula: dois anos desenvolvendo software em uma das maiores empresas de transporte da América Latina.</p>
+        </div>
       </div>
-    </div>
-  </section>
 
-  <footer class="page">© Allan – Software Developer</footer>
+      <ol class="timeline">
+        <li class="job">
+          <div>
+            <span class="job-num">01</span>
+            <span class="job-date">Jun. 2024 — Jun. 2026</span>
+          </div>
+          <div>
+            <h3 data-en="Technical Apprentice · Software Development">Aprendiz Técnico · Desenvolvimento de Software</h3>
+            <p class="job-org">Metrô de São Paulo · São Paulo, SP</p>
+            <ul>
+              <li data-en="Developed web applications in Java, Spring Boot and ReactJS over two years, applying good architecture practices.">Desenvolveu aplicações web em Java, Spring Boot e ReactJS ao longo de dois anos, aplicando boas práticas de arquitetura.</li>
+              <li data-en="Collaborated in multidisciplinary teams under agile methodologies, contributing to on-time deliveries.">Colaborou em equipes multidisciplinares sob metodologias ágeis, contribuindo para entregas dentro dos prazos.</li>
+              <li data-en="Delivered the complete backend cycle and deployment of the capstone project, integrating frontend and hosting infrastructure.">Entregou o ciclo completo de backend e deploy do TCC, integrando frontend e infraestrutura de hospedagem.</li>
+            </ul>
+            <div class="chips">
+              <span class="chip">Java</span><span class="chip">Spring Boot</span><span class="chip">ReactJS</span><span class="chip">Agile</span><span class="chip">Deploy</span>
+            </div>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ── Education ────────────────────────────────── -->
+    <section id="formacao">
+      <div class="sec-head">
+        <span class="sec-num">03 / <span data-en="Education">Formação</span></span>
+        <div>
+          <h2 data-en="Education and credentials">Formação e credenciais</h2>
+          <p data-en="A technical foundation from SENAI, a degree in progress at FATEC and continuous certifications in engineering, security and AI.">Base técnica pelo SENAI, graduação em andamento na FATEC e certificações contínuas em engenharia, segurança e IA.</p>
+        </div>
+      </div>
+
+      <div class="edu">
+        <div class="edu-item">
+          <span class="edu-when" data-en="Jun. 2024 — Jun. 2027 · ongoing">Jun. 2024 — Jun. 2027 · cursando</span>
+          <div>
+            <h3 data-en="Multiplatform Software Development">Desenvolvimento de Software Multiplataforma</h3>
+            <p>FATEC Zona Sul · São Paulo, SP</p>
+          </div>
+        </div>
+        <div class="edu-item">
+          <span class="edu-when" data-en="Jun. 2024 — Jun. 2026 · completed">Jun. 2024 — Jun. 2026 · concluído</span>
+          <div>
+            <h3 data-en="Systems Development Technician">Técnico em Desenvolvimento de Sistemas</h3>
+            <p>SENAI · São Paulo, SP</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="split">
+        <div class="panel">
+          <h3 data-en="Certifications">Certificações</h3>
+          <div class="cert"><div><strong data-en="Software Engineering">Engenharia de Software</strong><em>FIAP Nano Cursos</em></div><span>2026</span></div>
+          <div class="cert"><div><strong>Cybersecurity Fundamentals</strong><em>IBM SkillsBuild</em></div><span>2026</span></div>
+          <div class="cert"><div><strong>AI Fluency: Framework &amp; Foundations</strong><em>Anthropic</em></div><span>2026</span></div>
+          <div class="cert"><div><strong data-en="Introduction to Git">Introdução ao Git</strong><em>Microsoft Learn</em></div><span>2026</span></div>
+          <div class="cert"><div><strong>JavaScript Essentials 1</strong><em>Cisco</em></div><span>2025</span></div>
+          <div class="cert"><div><strong>Samsung Innovation Campus</strong><em data-en="Innovation Program">Programa de Inovação</em></div><span>2024</span></div>
+          <div class="cert"><div><strong>AWS Fundamentals</strong><em>FATEC Zona Sul</em></div><span>2024</span></div>
+          <div class="cert"><div><strong>HTML, CSS <span data-en="and">e</span> JavaScript</strong><em>Coursera</em></div><span>—</span></div>
+          <div class="cert"><div><strong>JavaScript: jQuery <span data-en="and">e</span> JSON</strong><em>Coursera</em></div><span>—</span></div>
+          <div class="cert"><div><strong data-en="Programming Logic">Lógica de Programação</strong><em>SENAI</em></div><span>—</span></div>
+          <div class="cert"><div><strong data-en="Information Technology">Tecnologia da Informação</strong><em>SENAI</em></div><span>—</span></div>
+        </div>
+
+        <div class="panel">
+          <h3 data-en="Awards">Prêmios</h3>
+          <div class="award"><i>01</i><div><b data-en="2nd place — Samsung Innovation Campus 2024">2º lugar — Samsung Innovation Campus 2024</b><span data-en="Among 10 teams in the innovation program.">Entre 10 equipes no programa de inovação.</span></div></div>
+          <div class="award"><i>02</i><div><b data-en="Honorable mention — National Math Olympiad 2020">Menção honrosa — Olimpíada Nacional de Matemática 2020</b><span data-en="Among 100 participants.">Entre 100 participantes.</span></div></div>
+          <div class="award"><i>03</i><div><b data-en="40th place — INTER-FATECs 2026">40º lugar — INTER-FATECs 2026</b><span data-en="São Paulo state competition.">Competição estadual de São Paulo.</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Skills ───────────────────────────────────── -->
+    <section id="competencias">
+      <div class="sec-head">
+        <span class="sec-num">04 / <span data-en="Skills">Competências</span></span>
+        <div>
+          <h2 data-en="What I work with">Com o que eu trabalho</h2>
+          <p data-en="A broad technical base with a backend core — and a clear list of what is still in progress.">Base técnica ampla com núcleo em backend — e uma lista transparente do que ainda está em aprendizado.</p>
+        </div>
+      </div>
+
+      <div class="skill-grid">
+        <div class="skill">
+          <h3>Backend <span data-en="core">núcleo</span></h3>
+          <div class="chips">
+            <span class="chip">Java</span><span class="chip">Spring Boot</span><span class="chip">Python</span><span class="chip">Flask</span><span class="chip">Node.js</span><span class="chip">Express.js</span><span class="chip">C# / .NET</span><span class="chip">PHP</span><span class="chip">REST APIs</span><span class="chip">JWT</span><span class="chip">MQTT</span><span class="chip">Swagger</span>
+          </div>
+        </div>
+        <div class="skill">
+          <h3 data-en="Data">Dados</h3>
+          <div class="chips">
+            <span class="chip">SQL</span><span class="chip">PostgreSQL</span><span class="chip">MySQL</span><span class="chip">Redis</span><span class="chip">Firestore</span><span class="chip" data-en="NoSQL modeling">Modelagem NoSQL</span><span class="chip">Power BI</span><span class="chip" data-en="ETL (learning)">ETL (em aprendizado)</span>
+          </div>
+        </div>
+        <div class="skill">
+          <h3>Frontend</h3>
+          <div class="chips">
+            <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">Bootstrap</span><span class="chip" data-en="React (learning)">React (em aprendizado)</span><span class="chip" data-en="React Native (learning)">React Native (em aprendizado)</span>
+          </div>
+        </div>
+        <div class="skill">
+          <h3 data-en="Tools &amp; Infra">Ferramentas e Infra</h3>
+          <div class="chips">
+            <span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Docker</span><span class="chip">Render</span><span class="chip">AWS Fundamentals</span><span class="chip" data-en="Automated tests (Node.js)">Testes automatizados (Node.js)</span>
+          </div>
+        </div>
+        <div class="skill">
+          <h3 data-en="Fundamentals">Fundamentos</h3>
+          <div class="chips">
+            <span class="chip" data-en="Programming logic">Lógica de programação</span><span class="chip" data-en="Information security">Segurança da informação</span><span class="chip">Windows</span><span class="chip" data-en="Computer maintenance">Manutenção de micros</span><span class="chip">Office</span>
+          </div>
+        </div>
+        <div class="skill">
+          <h3 data-en="Languages">Idiomas</h3>
+          <div class="chips">
+            <span class="chip" data-en="Portuguese — native">Português — nativo</span><span class="chip" data-en="English — intermediate">Inglês — intermediário</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Projects ─────────────────────────────────── -->
+    <section id="projetos">
+      <div class="sec-head">
+        <span class="sec-num">05 / <span data-en="Projects">Projetos</span></span>
+        <div>
+          <h2 data-en="More on GitHub">Mais no GitHub</h2>
+          <p data-en="Other public projects, from web apps to game engines.">Outros projetos públicos, de aplicações web a engines de jogo.</p>
+        </div>
+      </div>
+
+      <div class="proj-grid">
+        <a class="proj" href="https://github.com/allanlealluz/Beman" target="_blank" rel="noopener">
+          <span class="tag" data-en="Web app">Aplicação web</span>
+          <h3>Beman</h3>
+          <p data-en="Web app that consumes quote APIs — quote of the day, philosophy and the Bible — with search by theme.">Aplicativo web que consome APIs REST de citações — frase do dia, filosofia e bíblia — com busca por tema.</p>
+          <div class="chips"><span class="chip">JavaScript</span><span class="chip">REST APIs</span><span class="chip">HTML/CSS</span></div>
+          <span class="go">GitHub ↗</span>
+        </a>
+
+        <a class="proj" href="https://github.com/allanlealluz/LeveLog-Projeto-Senai" target="_blank" rel="noopener">
+          <span class="tag" data-en="SENAI project">Projeto SENAI</span>
+          <h3>LeveLog</h3>
+          <p data-en="Web platform to explore games, with trailers, screenshots, reviews and technical details for each title.">Plataforma web para explorar jogos, com trailers, capturas de tela, avaliações e detalhes técnicos de cada título.</p>
+          <div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></div>
+          <span class="go">GitHub ↗</span>
+        </a>
+
+        <a class="proj" href="https://github.com/allanlealluz/Sistema-bancario-Springboot" target="_blank" rel="noopener">
+          <span class="tag">Backend</span>
+          <h3 data-en="Banking system">Sistema Bancário</h3>
+          <p data-en="Banking system built in Java with Spring Boot.">Sistema bancário construído em Java com Spring Boot.</p>
+          <div class="chips"><span class="chip">Java</span><span class="chip">Spring Boot</span></div>
+          <span class="go">GitHub ↗</span>
+        </a>
+
+        <div class="proj private">
+          <span class="tag" data-en="Private · in development">Privado · em desenvolvimento</span>
+          <h3>Pocket Masters</h3>
+          <p data-en="Game with a custom JavaScript engine: Firebase authentication and Firestore data, PvP over WebRTC and automated tests with Node.js.">Jogo com engine própria em JavaScript modular: autenticação Firebase e dados no Firestore, PvP via WebRTC e testes automatizados com Node.js.</p>
+          <div class="chips"><span class="chip">JavaScript</span><span class="chip">Firebase</span><span class="chip">Firestore</span><span class="chip">PeerJS / WebRTC</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Contact ──────────────────────────────────── -->
+    <section id="contato" class="section-contact">
+      <div class="contact">
+        <div>
+          <h2 data-en="Let's talk?">Vamos conversar?</h2>
+          <p data-en="I am open to internships and junior software development roles, in São Paulo or fully remote.">Estou aberto a estágio e posições júnior em desenvolvimento de software, em São Paulo ou 100% remoto.</p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:allanlealluz@gmail.com">allanlealluz@gmail.com <span data-en="email">e-mail</span></a>
+          <a href="tel:+5511941313923">+55 11 94131-3923 <span data-en="phone">telefone</span></a>
+          <a href="https://www.linkedin.com/in/allan-leal-programmer/" target="_blank" rel="noopener">LinkedIn <span>↗</span></a>
+          <a href="https://github.com/allanlealluz" target="_blank" rel="noopener">GitHub <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+  </div>
 </main>
 
-<script>
-const quotes = [
-  ["Talk is cheap. Show me the code.", "Linus Torvalds"],
-  ["Premature optimization is the root of all evil.", "Donald Knuth"],
-  ["Simplicity is prerequisite for reliability.", "Edsger W. Dijkstra"],
-  ["Make it work, make it right, make it fast.", "Kent Beck"],
-  ["The best way to predict the future is to invent it.", "Alan Kay"],
-  ["Debugging is twice as hard as writing the code in the first place.", "Brian Kernighan"],
-  ["The most dangerous phrase in the language is, “We’ve always done it this way.”", "Grace Hopper"]
-];
-let i = Math.floor(Math.random() * quotes.length);
-const t = document.getElementById('q-text'),
-      a = document.getElementById('q-author'),
-      c = document.getElementById('q-count');
-function show() {
-  t.textContent = '“' + quotes[i][0].replace(/^“|”$/g, '') + '”';
-  if (quotes[i][0].startsWith('“')) t.textContent = quotes[i][0];
-  a.textContent = quotes[i][1];
-  c.textContent = (i + 1) + ' / ' + quotes.length;
-}
-document.getElementById('next').onclick = () => { i = (i + 1) % quotes.length; show(); };
-document.getElementById('prev').onclick = () => { i = (i - 1 + quotes.length) % quotes.length; show(); };
-show();
-</script>
+<footer class="page">
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Allan Leal da Luz · <span data-en="Built with plain HTML, CSS and JavaScript.">Feito com HTML, CSS e JavaScript puro.</span></span>
+    <a class="toplink" href="#top" data-en="Back to top ↑">Voltar ao topo ↑</a>
+  </div>
+</footer>
+
+<script src="assets/js/app.js" defer></script>
 </body>
 </html>
