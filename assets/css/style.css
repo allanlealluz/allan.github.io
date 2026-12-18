@@ -159,7 +159,9 @@
   .proj p{flex:1;margin:0;font-size:.87rem;color:var(--muted);line-height:1.55}
   .proj .chips{gap:6px}
   .proj .go{font:500 .76rem var(--mono);color:var(--accent);padding-top:2px}
-  .proj.private{cursor:default;background:linear-gradient(180deg,rgba(17,29,49,.5),var(--bg-2))}
+  .proj-links{display:flex;gap:16px;align-items:center}
+  .proj-links a{color:var(--accent);text-decoration:none}
+  .proj-links a:hover{text-decoration:underline}
 
   /* ── Contact / Footer ───────────────────────────────── */
   .section-contact{border-top:0;padding-top:0}
