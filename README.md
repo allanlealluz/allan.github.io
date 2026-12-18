@@ -15,6 +15,7 @@ Página única, sem framework e sem build, construída com HTML, CSS e JavaScrip
 - **Responsivo** — de celular a desktop, sem dependências.
 - **Acessível** — navegação por teclado, `skip link`, contraste e respeito a `prefers-reduced-motion`.
 - **Impressão limpa** — botão "Baixar CV (PDF)" entrega uma versão clara, paginada e legível.
+- **SEO e dados estruturados** — canonical, Open Graph, Twitter Card e JSON-LD (schema.org `Person`) para mecanismos de busca e compartilhamento.
 
 ## Estrutura
 

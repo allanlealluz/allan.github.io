@@ -8,9 +8,11 @@
     }
     @page{margin:14mm 13mm}
     body{background:#fff!important;font-size:10pt;line-height:1.45}
-    .top,.skip,.hero .codecard,.btns,.contact-links,.contact,.hero .eyebrow::before{display:none!important}
+    .top,.skip,.hero .codecard,.btns,.featured,.contact-links,.contact,.hero .eyebrow::before{display:none!important}
     .wrap{max-width:none;padding:0}
     .hero{display:block;padding:0 0 14px}
+    .avatar{width:54px;height:54px;margin-bottom:6px}
+    .avatar-fb{font-size:.8rem}
     h1{font-size:26pt;margin-bottom:4px}
     .role{font-size:12pt;margin-bottom:8px}
     .lede{font-size:9.5pt;margin-bottom:0;max-width:none}
@@ -46,6 +48,11 @@
     .skill-grid{grid-template-columns:repeat(2,1fr);gap:8px}
     .skill{padding:10px 12px;border-radius:8px}
     .skill h3{font-size:8pt;margin-bottom:7px}
+    .principles{grid-template-columns:repeat(2,1fr);gap:8px}
+    .principle{padding:10px 12px;border-radius:8px;break-inside:avoid}
+    .principle .p-num{font-size:6.5pt}
+    .principle h3{font-size:8pt;margin:3px 0 3px}
+    .principle p{font-size:7.4pt}
     .proj-grid{grid-template-columns:repeat(2,1fr);gap:8px}
     .proj{padding:12px;border-radius:8px;break-inside:avoid}
     .proj h3{font-size:9.5pt}

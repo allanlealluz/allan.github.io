@@ -5,9 +5,39 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Allan Leal — Desenvolvedor de Software</title>
 <meta name="description" content="Currículo de Allan Leal da Luz — desenvolvedor de software júnior com foco em backend e dados. Dois anos de desenvolvimento no Metrô de São Paulo, FATEC e SENAI.">
+<link rel="canonical" href="https://allanlealluz.github.io/allan.github.io/">
+<meta name="theme-color" content="#070c15">
 <meta property="og:title" content="Allan Leal — Desenvolvedor de Software">
 <meta property="og:description" content="Backend, dados e projetos publicados no GitHub. Formação técnica pelo SENAI e FATEC Zona Sul.">
 <meta property="og:type" content="profile">
+<meta property="og:url" content="https://allanlealluz.github.io/allan.github.io/">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://allanlealluz.github.io/allan.github.io/assets/img/allan.jpg">
+<meta property="og:image:alt" content="Retrato de Allan Leal da Luz">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Allan Leal — Desenvolvedor de Software">
+<meta name="twitter:description" content="Backend, dados e projetos publicados no GitHub. Formação técnica pelo SENAI e FATEC Zona Sul.">
+<meta name="twitter:image" content="https://allanlealluz.github.io/allan.github.io/assets/img/allan.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Allan Leal da Luz",
+  "jobTitle": "Desenvolvedor de Software",
+  "url": "https://allanlealluz.github.io/allan.github.io/",
+  "address": { "@type": "PostalAddress", "addressLocality": "São Paulo", "addressRegion": "SP", "addressCountry": "BR" },
+  "sameAs": [
+    "https://github.com/allanlealluz",
+    "https://www.linkedin.com/in/allan-leal-programmer/"
+  ],
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "FATEC Zona Sul" },
+    { "@type": "EducationalOrganization", "name": "SENAI São Paulo" }
+  ],
+  "knowsAbout": ["Java", "Spring Boot", "Python", "Node.js", "PostgreSQL", "Docker", "REST APIs"]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -20,7 +50,7 @@
 <header class="top">
   <div class="wrap bar">
     <a class="brand" href="#top" aria-label="Allan Leal — início">
-      <span class="mark">AL</span>
+      <span class="mark"><span aria-hidden="true">AL</span><img src="assets/img/allan.jpg" alt="" width="34" height="34" onerror="this.remove()"></span>
       <span class="who">
         <b>Allan Leal</b>
         <small data-en="Software Developer">Desenvolvedor de Software</small>
@@ -32,6 +62,7 @@
       <a href="#formacao" data-en="Education">Formação</a>
       <a href="#competencias" data-en="Skills">Competências</a>
       <a href="#projetos" data-en="Projects">Projetos</a>
+      <a href="#principios" data-en="Principles">Princípios</a>
       <a href="#contato" data-en="Contact">Contato</a>
     </nav>
     <div class="actions">
@@ -46,11 +77,18 @@
     <!-- ── Hero ─────────────────────────────────────── -->
     <section class="hero" id="top">
       <div>
-        <p class="eyebrow" data-en="São Paulo, SP · Brazil">São Paulo, SP · Brasil</p>
+        <span class="avatar">
+          <img src="assets/img/allan.jpg" alt="Allan Leal da Luz" width="72" height="72" onerror="this.remove()">
+          <span class="avatar-fb" aria-hidden="true">AL</span>
+        </span>
+        <p class="eyebrow">
+          <span>São Paulo, SP · Brasil</span>
+          <span class="open-pill" data-en="Open to internships &amp; junior roles">Aberto a estágio e júnior</span>
+        </p>
         <h1>Allan <span>Leal</span> da Luz</h1>
         <p class="role" data-en="<b>Junior</b> Software Developer · Backend &amp; Data">Desenvolvedor de Software <b>Júnior</b> · Backend e Dados</p>
-        <p class="lede" data-en="Early-career developer focused on backend and data. Two years building software at São Paulo Metro, a technical degree from SENAI and a BSc in progress at FATEC — creating APIs, integrations and web products that are already on GitHub.">
-          Desenvolvedor em início de carreira com foco em backend e dados. Dois anos construindo software no Metrô de São Paulo, formação técnica pelo SENAI e graduação em andamento na FATEC — criando APIs, integrações e produtos web que já estão no GitHub.
+        <p class="lede" data-en="I turn requirements into APIs running in production: backend, data and deploy. Two years building software at São Paulo Metro, a technical degree from SENAI and a BSc in progress at FATEC.">
+          Transformo requisito em API rodando em produção: backend, dados e deploy. Dois anos construindo software no Metrô de São Paulo, formação técnica pelo SENAI e graduação em andamento na FATEC.
         </p>
         <div class="btns">
           <a class="btn primary" href="mailto:allanlealluz@gmail.com" data-en="Get in touch">Fale comigo</a>
@@ -58,6 +96,13 @@
           <a class="btn" href="https://github.com/allanlealluz" target="_blank" rel="noopener">GitHub ↗</a>
           <a class="btn" href="https://www.linkedin.com/in/allan-leal-programmer/" target="_blank" rel="noopener">LinkedIn ↗</a>
         </div>
+        <a class="featured" href="#destaques">
+          <span class="featured-dot"></span>
+          <span class="featured-label" data-en="Featured">Em destaque</span>
+          <b>Monsai</b>
+          <span class="featured-desc" data-en="multi-tenant IoT backend for elderly care">backend IoT multi-tenant para saúde do idoso</span>
+          <span class="featured-go">↗</span>
+        </a>
         <ul class="contact-inline">
           <li><a href="mailto:allanlealluz@gmail.com">allanlealluz@gmail.com</a></li>
           <li><a href="tel:+5511941313923">+55 11 94131-3923</a></li>
@@ -96,8 +141,8 @@
         <span data-en="Public on GitHub, from elderly health to browser games">Públicos no GitHub, de saúde do idoso a jogos no navegador</span>
       </div>
       <div class="stat">
-        <b>11 <em data-en="certs">certificações</em></b>
-        <span data-en="FIAP, IBM, Anthropic, Cisco, Microsoft and SENAI">FIAP, IBM, Anthropic, Cisco, Microsoft e SENAI</span>
+        <b>12 <em data-en="certs">certificações</em></b>
+        <span data-en="FIAP, IBM, Anthropic, GitHub, Cisco, Microsoft and SENAI">FIAP, IBM, Anthropic, GitHub, Cisco, Microsoft e SENAI</span>
       </div>
       <div class="stat">
         <b><em data-en="2nd">2º</em> <span class="unit" data-en="place">lugar</span></b>
@@ -222,12 +267,14 @@
             <h3 data-en="Technical Apprentice · Software Development">Aprendiz Técnico · Desenvolvimento de Software</h3>
             <p class="job-org">Metrô de São Paulo · São Paulo, SP</p>
             <ul>
-              <li data-en="Developed web applications in Java, Spring Boot and ReactJS over two years, applying good architecture practices.">Desenvolveu aplicações web em Java, Spring Boot e ReactJS ao longo de dois anos, aplicando boas práticas de arquitetura.</li>
-              <li data-en="Collaborated in multidisciplinary teams under agile methodologies, contributing to on-time deliveries.">Colaborou em equipes multidisciplinares sob metodologias ágeis, contribuindo para entregas dentro dos prazos.</li>
-              <li data-en="Delivered the complete backend cycle and deployment of the capstone project, integrating frontend and hosting infrastructure.">Entregou o ciclo completo de backend e deploy do TCC, integrando frontend e infraestrutura de hospedagem.</li>
+              <li data-en="Developed web applications in Java, Spring Boot and ReactJS over two years, applying good architecture practices and code review.">Desenvolvi aplicações web em Java, Spring Boot e ReactJS ao longo de dois anos, aplicando boas práticas de arquitetura e revisão de código.</li>
+              <li data-en="Delivered the capstone backend end-to-end, from API to deploy, including DevOps routines, hosting and production monitoring.">Entreguei o backend do TCC de ponta a ponta, da API ao deploy, cuidando também das rotinas de DevOps, da hospedagem e do monitoramento em produção.</li>
+              <li data-en="Optimized internal and external workflows by designing and building solutions for the company's processes.">Otimizei fluxos internos e externos da companhia, desenhando e construindo soluções para os processos de trabalho.</li>
+              <li data-en="Completed a specialized technical course funded by the company, combining continuous training and hands-on practice.">Concluí curso técnico especializado financiado pela empresa, unindo capacitação contínua e prática profissional.</li>
+              <li data-en="Worked in multidisciplinary teams under agile methodologies, keeping deliveries on schedule.">Trabalhei em equipes multidisciplinares com metodologias ágeis, mantendo as entregas dentro do prazo.</li>
             </ul>
             <div class="chips">
-              <span class="chip">Java</span><span class="chip">Spring Boot</span><span class="chip">ReactJS</span><span class="chip">Agile</span><span class="chip">Deploy</span>
+              <span class="chip">Java</span><span class="chip">Spring Boot</span><span class="chip">ReactJS</span><span class="chip">PostgreSQL</span><span class="chip">DevOps</span><span class="chip">Agile</span><span class="chip">Deploy</span>
             </div>
           </div>
         </li>
@@ -268,6 +315,7 @@
           <div class="cert"><div><strong>Cybersecurity Fundamentals</strong><em>IBM SkillsBuild</em></div><span data-en="Dec 2026">Dez 2026</span></div>
           <div class="cert"><div><strong>AI Fluency: Framework &amp; Foundations</strong><em>Anthropic</em></div><span>Nov 2026</span></div>
           <div class="cert"><div><strong data-en="Introduction to Git">Introdução ao Git</strong><em>Microsoft Learn</em></div><span>Nov 2026</span></div>
+          <div class="cert"><div><strong>GitHub Foundations</strong><em>GitHub</em></div><span>—</span></div>
           <div class="cert"><div><strong>JavaScript Essentials 1</strong><em>Cisco</em></div><span>2025</span></div>
           <div class="cert"><div><strong>Samsung Innovation Campus</strong><em data-en="Innovation Program">Programa de Inovação</em></div><span>2024</span></div>
           <div class="cert"><div><strong>AWS Fundamentals</strong><em>FATEC Zona Sul</em></div><span>2024</span></div>
@@ -280,8 +328,9 @@
         <div class="panel">
           <h3 data-en="Awards">Prêmios</h3>
           <div class="award"><i>01</i><div><b data-en="2nd place — Samsung Innovation Campus 2024">2º lugar — Samsung Innovation Campus 2024</b><span data-en="Among 10 teams in the innovation program.">Entre 10 equipes no programa de inovação.</span></div></div>
-          <div class="award"><i>02</i><div><b data-en="Honorable mention — National Math Olympiad 2020">Menção honrosa — Olimpíada Nacional de Matemática 2020</b><span data-en="Among 100 participants.">Entre 100 participantes.</span></div></div>
-          <div class="award"><i>03</i><div><b data-en="40th place — INTER-FATECs 2026">40º lugar — INTER-FATECs 2026</b><span data-en="São Paulo state competition.">Competição estadual de São Paulo.</span></div></div>
+          <div class="award"><i>02</i><div><b data-en="Highlight project — Samsung Innovation Campus">Projeto Destaque — Samsung Innovation Campus</b><span data-en="Recognition for a standout project in the innovation program.">Reconhecimento de projeto destaque no programa de inovação.</span></div></div>
+          <div class="award"><i>03</i><div><b data-en="Honorable mention — National Math Olympiad 2020">Menção honrosa — Olimpíada Nacional de Matemática 2020</b><span data-en="Among 100 participants.">Entre 100 participantes.</span></div></div>
+          <div class="award"><i>04</i><div><b data-en="40th place — INTER-FATECs 2026">40º lugar — INTER-FATECs 2026</b><span data-en="São Paulo state competition.">Competição estadual de São Paulo.</span></div></div>
         </div>
       </div>
     </section>
@@ -324,7 +373,7 @@
         <div class="skill">
           <h3 data-en="Fundamentals">Fundamentos</h3>
           <div class="chips">
-            <span class="chip" data-en="Programming logic">Lógica de programação</span><span class="chip" data-en="Information security">Segurança da informação</span><span class="chip">Windows</span><span class="chip" data-en="Computer maintenance">Manutenção de micros</span><span class="chip">Office</span>
+            <span class="chip" data-en="Programming logic">Lógica de programação</span><span class="chip" data-en="Requirements engineering">Engenharia de requisitos</span><span class="chip" data-en="Information security">Segurança da informação</span><span class="chip">Windows</span><span class="chip" data-en="Computer maintenance">Manutenção de micros</span><span class="chip">Office</span>
           </div>
         </div>
         <div class="skill">
@@ -384,12 +433,46 @@
       </div>
     </section>
 
+    <!-- ── Principles ───────────────────────────────── -->
+    <section id="principios">
+      <div class="sec-head">
+        <span class="sec-num">06 / <span data-en="How I work">Como eu trabalho</span></span>
+        <div>
+          <h2 data-en="The habits behind the projects">Os hábitos por trás dos projetos</h2>
+          <p data-en="What I already apply in every project I ship, from the first commit to deploy.">O que já aplico em cada projeto que entrego, do primeiro commit ao deploy.</p>
+        </div>
+      </div>
+
+      <div class="principles">
+        <div class="principle">
+          <span class="p-num">01</span>
+          <h3 data-en="Security by default">Segurança por padrão</h3>
+          <p data-en="JWT per user, a key per device and isolation per tenant in Monsai; checks against real threat data in SafeClick.">JWT por usuário, chave por dispositivo e isolamento por tenant no Monsai; checagens contra bases reais de ameaça no SafeClick.</p>
+        </div>
+        <div class="principle">
+          <span class="p-num">02</span>
+          <h3 data-en="Test before deploy">Testar antes de publicar</h3>
+          <p data-en="Unit and integration tests on the APIs, Vitest and Playwright on the frontend, CI running on every push.">Testes unitários e de integração nas APIs, Vitest e Playwright no frontend, CI rodando a cada push.</p>
+        </div>
+        <div class="principle">
+          <span class="p-num">03</span>
+          <h3 data-en="Docs are part of the delivery">Documentação faz parte da entrega</h3>
+          <p data-en="OpenAPI on the APIs, readable READMEs and setup steps that another developer can follow without asking.">OpenAPI nas APIs, READMEs legíveis e passos de setup que outro desenvolvedor segue sem precisar perguntar.</p>
+        </div>
+        <div class="principle">
+          <span class="p-num">04</span>
+          <h3 data-en="From commit to deploy">Do commit ao deploy</h3>
+          <p data-en="Docker Compose, Render and Cloudflare Pages: the project is not done when it compiles, but when it is online.">Docker Compose, Render e Cloudflare Pages: o projeto não termina quando compila, e sim quando está no ar.</p>
+        </div>
+      </div>
+    </section>
+
     <!-- ── Contact ──────────────────────────────────── -->
     <section id="contato" class="section-contact">
       <div class="contact">
         <div>
-          <h2 data-en="Let's talk?">Vamos conversar?</h2>
-          <p data-en="I am open to internships and junior development roles, in São Paulo city (on-site/hybrid) or fully remote.">Estou aberto a estágio e posições júnior em desenvolvimento, em São Paulo capital (presencial/híbrido) ou 100% remoto.</p>
+          <h2 data-en="Let's build something?">Vamos construir algo?</h2>
+          <p data-en="I am looking for my next team: an internship or junior role in backend, data or full-stack. On-site or hybrid in São Paulo, or fully remote. If you have a problem worth solving with code, write me.">Procuro meu próximo time: estágio ou posição júnior em backend, dados ou full-stack. Presencial/híbrido em São Paulo ou 100% remoto. Se você tem um problema que vale a pena resolver com código, me chama.</p>
         </div>
         <div class="contact-links">
           <a href="mailto:allanlealluz@gmail.com">allanlealluz@gmail.com <span data-en="email">e-mail</span></a>
