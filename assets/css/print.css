@@ -61,6 +61,14 @@
     .proj p{font-size:7.4pt}
     .proj .go{display:none}
     .proj-shot-link{display:none}
+    .recs{grid-template-columns:repeat(2,1fr);gap:8px}
+    .rec{padding:10px 12px;border-radius:8px;break-inside:avoid;background:#fff}
+    .rec::before{display:none}
+    .rec p{font-size:7.4pt;margin:0 0 6px}
+    .rec p:first-of-type{margin-top:0}
+    .rec footer{padding-top:7px}
+    .rec footer b{font-size:8pt}
+    .rec footer span,.rec footer small{font-size:6.8pt}
     footer.page{border:0;padding:10px 0 0;font-size:7pt}
     footer .toplink{display:none}
   }

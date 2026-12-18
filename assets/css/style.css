@@ -192,6 +192,17 @@
   .proj-links a{color:var(--accent);text-decoration:none}
   .proj-links a:hover{text-decoration:underline}
 
+  /* ── Recommendations ───────────────────────────────── */
+  .recs{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px;align-items:start}
+  .rec{position:relative;margin:0;padding:28px 28px 22px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,rgba(17,29,49,.72),rgba(14,23,40,.72))}
+  .rec::before{content:"\201C";position:absolute;top:2px;left:24px;font:700 3.4rem/1 var(--display);color:var(--accent);opacity:.3}
+  .rec p{margin:14px 0;color:var(--muted);font-size:.9rem;line-height:1.65}
+  .rec p:first-of-type{margin-top:24px}
+  .rec footer{display:flex;flex-direction:column;gap:2px;padding-top:14px;border-top:1px solid var(--line)}
+  .rec footer b{font:600 .95rem var(--display);color:var(--text)}
+  .rec footer span{font-size:.82rem;color:var(--muted)}
+  .rec footer small{margin-top:5px;font:400 .72rem var(--mono);color:var(--dim)}
+
   /* ── Contact / Footer ───────────────────────────────── */
   .section-contact{border-top:0;padding-top:0}
   .contact{display:grid;grid-template-columns:1fr auto;gap:36px;align-items:center;border:1px solid var(--line);border-radius:22px;padding:46px;background:linear-gradient(135deg,rgba(122,167,255,.1),rgba(127,240,196,.045))}
